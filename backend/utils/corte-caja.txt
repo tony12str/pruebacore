@@ -1,0 +1,19 @@
+
+        POS CORE - CORTE DE CAJA
+----------------------------------------
+Fecha: 12/8/2025, 15:43:35
+Usuario: juancajero
+----------------------------------------
+Venta 689bb3a12a97d66cfe421cb0 - $92.80
+----------------------------------------
+Monto Inicial: $0.00
+Total Ventas: $92.80
+TOTAL CON MONTO INICIAL: $92.80
+
+Métodos de Pago:
+EFECTIVO: $92.80
+TARJETA: $0.00
+TRANSFERENCIA: $0.00
+MIXTO: $0.00
+
+¡Gracias por su esfuerzo hoy!

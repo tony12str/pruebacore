@@ -1,0 +1,15 @@
+
+      POS CORE
+  ---------------------
+  Fecha: 12/8/2025, 15:35:29
+  Cajero: juancajero
+  ---------------------
+LIGA H-270 x1 - $80.00
+  ---------------------
+  Subtotal: $80.00
+  Impuestos: $12.80
+  Total: $92.80
+  Pagado: $100.00
+  Cambio: $7.20
+  ---------------------
+  ¡Gracias por su compra!
