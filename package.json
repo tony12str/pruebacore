@@ -2,8 +2,10 @@
   "name": "pos_core-main-import",
   "version": "1.0.0",
   "description": "POS_CORE POS BETA",
-  "main": "index.js",
+  "private": true,
+  "engines": { "node": "18.x" },
   "scripts": {
+    "dev": "node backend/server.js",
     "start": "node backend/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -43,3 +45,4 @@
     "nodemon": "^3.0.1"
   }
 }
+
